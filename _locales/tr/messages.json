@@ -1,0 +1,173 @@
+{
+   "btn_checkout_plans": {
+      "message": "Planları incele"
+   },
+   "export_settings_not_pdf_tagline": {
+      "message": "PDF olmayan dışa aktarma türleri için ayarlar."
+   },
+   "export_settings_tagline": {
+      "message": "Genel ayarlar."
+   },
+   "export_settings_title": {
+      "message": "Dışa Aktarma Ayarları"
+   },
+   "ext_description": {
+      "message": "ChatGPT konuşmalarını PDF, Markdown, Metin vb. olarak indirin. ChatGPT sonuçlarını PDF olarak indirin. ChatGPT'yi kolayca güzel bir PDF'ye dönüştürün."
+   },
+   "ext_fulltitle": {
+      "message": "ChatGPT Exporter - ChatGPT'yi PDF, MD ve daha fazlasına dönüştürün"
+   },
+   "feedback": {
+      "message": "Geri Bildirim"
+   },
+   "label_auto_show_thinking": {
+      "message": "Düşünce Sürecini Otomatik Göster:"
+   },
+   "label_content_title": {
+      "message": "İçerik Başlığı:"
+   },
+   "label_convo_link": {
+      "message": "Konuşma Bağlantısı:"
+   },
+   "label_copy_to_clipboard": {
+      "message": "Panoya Kopyala:"
+   },
+   "label_dark_mode": {
+      "message": "Karanlık Mod:"
+   },
+   "label_date_and_time": {
+      "message": "Tarih ve Saat:"
+   },
+   "label_display_btns": {
+      "message": "Dışa Aktarma Düğmelerini Göster / Gizle:"
+   },
+   "label_download_location": {
+      "message": "İndirme Konumu:"
+   },
+   "label_file_name": {
+      "message": "Dosya Adı:"
+   },
+   "label_file_name_prefix": {
+      "message": "Dosya Adı Öneki:"
+   },
+   "label_font_family": {
+      "message": "Yazı tipi:"
+   },
+   "label_font_size": {
+      "message": "Yazı boyutu:"
+   },
+   "label_mute_export": {
+      "message": "Dışa Aktarmayı Sessize Al:"
+   },
+   "label_page_break_per_prompt": {
+      "message": "Her soru için sayfa sonu:"
+   },
+   "label_page_format": {
+      "message": "Sayfa Formatı:"
+   },
+   "label_page_margin": {
+      "message": "Sayfa Kenar Boşluğu:"
+   },
+   "label_remove_branding": {
+      "message": "Markalamayı Kaldır:"
+   },
+   "label_remove_icons": {
+      "message": "Simgeleri Kaldır:"
+   },
+   "label_remove_page_number": {
+      "message": "Sayfa Numarasını Kaldır:"
+   },
+   "label_table_of_contents": {
+      "message": "İçindekiler:"
+   },
+   "label_user_info": {
+      "message": "Kullanıcı Bilgisi:"
+   },
+   "language": {
+      "message": "Turkish"
+   },
+   "link_contact_support": {
+      "message": "Destek ile İletişime Geç"
+   },
+   "link_feature_request": {
+      "message": "Özellik İsteği"
+   },
+   "link_my_account": {
+      "message": "Hesabım"
+   },
+   "link_open_chatgpt": {
+      "message": "ChatGPT Web Sitesini Aç"
+   },
+   "link_settings_download": {
+      "message": "Ayarları Aç"
+   },
+   "msg_bad": {
+      "message": "Kötü"
+   },
+   "msg_export_success": {
+      "message": "Dışa Aktarma Başarılı!"
+   },
+   "msg_export_success_copy_to_clipboard": {
+      "message": "Panoya kopyalama başarılı!"
+   },
+   "msg_good": {
+      "message": "İyi"
+   },
+   "msg_help_others_learn_about_us": {
+      "message": "Bu, diğerlerinin eklenti hakkında daha fazla bilgi edinmesine yardımcı olacaktır."
+   },
+   "msg_if_issue_or_idea": {
+      "message": "Herhangi bir sorun veya fikriniz varsa, lütfen bize ulaşın."
+   },
+   "msg_rate_or_review": {
+      "message": "Chrome Web Mağazası'nda Değerlendir veya İncele"
+   },
+   "msg_related_extension": {
+      "message": "İlgili Eklenti:"
+   },
+   "msg_thanks_for_support": {
+      "message": "Desteğiniz için teşekkürler!"
+   },
+   "msg_usage": {
+      "message": "Kullanım"
+   },
+   "msg_usage_reach_daily_quota": {
+      "message": "günlük kotaya ulaşıldı"
+   },
+   "msg_what_you_think": {
+      "message": "Bu eklenti hakkında ne düşünüyorsunuz?"
+   },
+   "solo_dev_charge_fee": {
+      "message": "Tek başıma bir geliştirici olarak, hizmetin bakım maliyetlerini karşılamak için küçük bir ücret alıyorum. Anlayışınız ve desteğiniz için gerçekten minnettarım."
+   },
+   "thanks": {
+      "message": "❤️ ile yapıldı. Kullandığınız için teşekkürler."
+   },
+   "tooltip_auto_show_thinking": {
+      "message": "Bir düşünce sürecini genişlettiğinizde, bu süreç dışa aktarmanıza dahil edilir. Neyin dışa aktarılacağını kontrol etmek için her düşünce sürecini genişletebilir veya daraltabilirsiniz."
+   },
+   "tooltip_copy_to_clipboard": {
+      "message": "Dosya olarak indirmek yerine içeriği panoya kopyalar."
+   },
+   "tooltip_download_location": {
+      "message": "Dosyaların nerede kaydedileceğini değiştirin veya Chrome Ayarları'nda her seferinde sorulmasını seçin."
+   },
+   "tooltip_main_checkbox": {
+      "message": "Tüm mesajları hızlıca seçin veya seçimi kaldırın."
+   },
+   "tooltip_mute_export": {
+      "message": "Dışa Aktarma Başarılı iletişim kutusunu gösterme."
+   },
+   "tooltip_page_break_per_prompt": {
+      "message": "Etkinleştirildiğinde, her kullanıcı sorusu yeni bir sayfada başlar."
+   },
+   "tooltip_pro_plan_feature": {
+      "message": "Pro plan özelliği"
+   },
+   "tooltip_remove_branding": {
+      "message": "ChatGPT Exporter markalamasını, simge ve bağlantı dahil kaldırın."
+   },
+   "tooltip_remove_icons": {
+      "message": "PDF'deki Kullanıcı ve ChatGPT simgelerini kaldırın"
+   }
+}

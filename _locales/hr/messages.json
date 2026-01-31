@@ -1,0 +1,173 @@
+{
+   "btn_checkout_plans": {
+      "message": "Pogledaj planove"
+   },
+   "export_settings_not_pdf_tagline": {
+      "message": "Postavke za vrste izvoza koje nisu PDF."
+   },
+   "export_settings_tagline": {
+      "message": "Zajedničke postavke."
+   },
+   "export_settings_title": {
+      "message": "Postavke izvoza"
+   },
+   "ext_description": {
+      "message": "Preuzmite ChatGPT razgovore kao PDF, Markdown, Tekst itd. Preuzmite ChatGPT rezultate u PDF. Jednostavno pretvorite ChatGPT u lijepi PDF."
+   },
+   "ext_fulltitle": {
+      "message": "ChatGPT Exporter - ChatGPT u PDF, MD i više"
+   },
+   "feedback": {
+      "message": "Povratne informacije"
+   },
+   "label_auto_show_thinking": {
+      "message": "Automatski prikaži proces razmišljanja:"
+   },
+   "label_content_title": {
+      "message": "Naslov sadržaja:"
+   },
+   "label_convo_link": {
+      "message": "Poveznica razgovora:"
+   },
+   "label_copy_to_clipboard": {
+      "message": "Kopiraj u međuspremnik:"
+   },
+   "label_dark_mode": {
+      "message": "Tamni način rada:"
+   },
+   "label_date_and_time": {
+      "message": "Datum i vrijeme:"
+   },
+   "label_display_btns": {
+      "message": "Prikaži / Sakrij gumbove za izvoz:"
+   },
+   "label_download_location": {
+      "message": "Mjesto preuzimanja:"
+   },
+   "label_file_name": {
+      "message": "Naziv datoteke:"
+   },
+   "label_file_name_prefix": {
+      "message": "Prefiks naziva datoteke:"
+   },
+   "label_font_family": {
+      "message": "Font:"
+   },
+   "label_font_size": {
+      "message": "Veličina fonta:"
+   },
+   "label_mute_export": {
+      "message": "Isključi zvuk izvoza:"
+   },
+   "label_page_break_per_prompt": {
+      "message": "Prijelom stranice po promptu:"
+   },
+   "label_page_format": {
+      "message": "Format stranice:"
+   },
+   "label_page_margin": {
+      "message": "Margina stranice:"
+   },
+   "label_remove_branding": {
+      "message": "Ukloni brendiranje:"
+   },
+   "label_remove_icons": {
+      "message": "Ukloni ikone:"
+   },
+   "label_remove_page_number": {
+      "message": "Ukloni broj stranice:"
+   },
+   "label_table_of_contents": {
+      "message": "Sadržaj:"
+   },
+   "label_user_info": {
+      "message": "Informacije o korisniku:"
+   },
+   "language": {
+      "message": "Croatian"
+   },
+   "link_contact_support": {
+      "message": "Kontaktirajte podršku"
+   },
+   "link_feature_request": {
+      "message": "Zatražite funkciju"
+   },
+   "link_my_account": {
+      "message": "Moj račun"
+   },
+   "link_open_chatgpt": {
+      "message": "Otvori ChatGPT web stranicu"
+   },
+   "link_settings_download": {
+      "message": "Otvori postavke"
+   },
+   "msg_bad": {
+      "message": "Loše"
+   },
+   "msg_export_success": {
+      "message": "Izvoz uspješan!"
+   },
+   "msg_export_success_copy_to_clipboard": {
+      "message": "Kopiranje u međuspremnik uspješno!"
+   },
+   "msg_good": {
+      "message": "Dobro"
+   },
+   "msg_help_others_learn_about_us": {
+      "message": "Ovo bi pomoglo drugima da saznaju više o proširenju."
+   },
+   "msg_if_issue_or_idea": {
+      "message": "Ako imate problema ili ideja, slobodno nas kontaktirajte."
+   },
+   "msg_rate_or_review": {
+      "message": "Ocijenite ili napišite recenziju u Chrome Web Store"
+   },
+   "msg_related_extension": {
+      "message": "Povezano proširenje:"
+   },
+   "msg_thanks_for_support": {
+      "message": "Hvala na podršci!"
+   },
+   "msg_usage": {
+      "message": "Korištenje"
+   },
+   "msg_usage_reach_daily_quota": {
+      "message": "korištenje je doseglo dnevnu kvotu"
+   },
+   "msg_what_you_think": {
+      "message": "Što mislite o ovom proširenju?"
+   },
+   "solo_dev_charge_fee": {
+      "message": "Kao samostalni programer, naplaćujem malu naknadu kako bih pomogao pokriti troškove održavanja usluge. Zaista cijenim vaše razumijevanje i podršku."
+   },
+   "thanks": {
+      "message": "Izgrađeno s ❤️. Hvala što ga koristite."
+   },
+   "tooltip_auto_show_thinking": {
+      "message": "Kada proširite proces razmišljanja, bit će uključen u vaš izvoz. Možete proširiti ili sažeti svaki proces razmišljanja da kontrolirate što se izvozi."
+   },
+   "tooltip_copy_to_clipboard": {
+      "message": "Kopiraj sadržaj u međuspremnik umjesto preuzimanja kao datoteku."
+   },
+   "tooltip_download_location": {
+      "message": "Promijenite gdje se datoteke spremaju ili odaberite da vas pitaju svaki put u Chrome postavkama."
+   },
+   "tooltip_main_checkbox": {
+      "message": "Brzo odaberite ili poništite odabir svih poruka."
+   },
+   "tooltip_mute_export": {
+      "message": "Ne prikazuj dijalog za uspješan izvoz."
+   },
+   "tooltip_page_break_per_prompt": {
+      "message": "Kada je omogućeno, svaki korisnicki prompt će početi na novoj stranici."
+   },
+   "tooltip_pro_plan_feature": {
+      "message": "Funkcija Pro plana"
+   },
+   "tooltip_remove_branding": {
+      "message": "Uklonite brendiranje ChatGPT Exporter, uključujući ikonu i poveznicu."
+   },
+   "tooltip_remove_icons": {
+      "message": "Uklonite korisničke i ChatGPT ikone u PDF-u"
+   }
+}

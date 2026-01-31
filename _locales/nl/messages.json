@@ -1,0 +1,173 @@
+{
+   "btn_checkout_plans": {
+      "message": "Bekijk de plannen"
+   },
+   "export_settings_not_pdf_tagline": {
+      "message": "Instellingen voor niet-PDF exporttypes."
+   },
+   "export_settings_tagline": {
+      "message": "Algemene instellingen."
+   },
+   "export_settings_title": {
+      "message": "Export Instellingen"
+   },
+   "ext_description": {
+      "message": "Download ChatGPT-gesprekken als PDF, Markdown, Tekst, etc. Download ChatGPT-resultaten naar PDF. Converteer ChatGPT eenvoudig naar een mooie PDF."
+   },
+   "ext_fulltitle": {
+      "message": "ChatGPT Exporter - ChatGPT naar PDF, MD en meer"
+   },
+   "feedback": {
+      "message": "Feedback"
+   },
+   "label_auto_show_thinking": {
+      "message": "Automatisch denkproces tonen:"
+   },
+   "label_content_title": {
+      "message": "Inhoudstitel:"
+   },
+   "label_convo_link": {
+      "message": "Gesprekslink:"
+   },
+   "label_copy_to_clipboard": {
+      "message": "Kopiëren naar klembord:"
+   },
+   "label_dark_mode": {
+      "message": "Donkere modus:"
+   },
+   "label_date_and_time": {
+      "message": "Datum & Tijd:"
+   },
+   "label_display_btns": {
+      "message": "Exportknoppen tonen / verbergen:"
+   },
+   "label_download_location": {
+      "message": "Downloadlocatie:"
+   },
+   "label_file_name": {
+      "message": "Bestandsnaam:"
+   },
+   "label_file_name_prefix": {
+      "message": "Bestandsnaamvoorvoegsel:"
+   },
+   "label_font_family": {
+      "message": "Lettertype:"
+   },
+   "label_font_size": {
+      "message": "Lettergrootte:"
+   },
+   "label_mute_export": {
+      "message": "Export dempen:"
+   },
+   "label_page_break_per_prompt": {
+      "message": "Pagina-einde per prompt:"
+   },
+   "label_page_format": {
+      "message": "Paginaformaat:"
+   },
+   "label_page_margin": {
+      "message": "Paginamarge:"
+   },
+   "label_remove_branding": {
+      "message": "Branding verwijderen:"
+   },
+   "label_remove_icons": {
+      "message": "Pictogrammen verwijderen:"
+   },
+   "label_remove_page_number": {
+      "message": "Paginanummer verwijderen:"
+   },
+   "label_table_of_contents": {
+      "message": "Inhoudsopgave:"
+   },
+   "label_user_info": {
+      "message": "Gebruikersinformatie:"
+   },
+   "language": {
+      "message": "Dutch"
+   },
+   "link_contact_support": {
+      "message": "Contact Ondersteuning"
+   },
+   "link_feature_request": {
+      "message": "Functieverzoek"
+   },
+   "link_my_account": {
+      "message": "Mijn Account"
+   },
+   "link_open_chatgpt": {
+      "message": "Open ChatGPT Website"
+   },
+   "link_settings_download": {
+      "message": "Instellingen openen"
+   },
+   "msg_bad": {
+      "message": "Slecht"
+   },
+   "msg_export_success": {
+      "message": "Export succesvol!"
+   },
+   "msg_export_success_copy_to_clipboard": {
+      "message": "Kopiëren naar klembord succesvol!"
+   },
+   "msg_good": {
+      "message": "Goed"
+   },
+   "msg_help_others_learn_about_us": {
+      "message": "Dit zou anderen helpen meer over de extensie te leren."
+   },
+   "msg_if_issue_or_idea": {
+      "message": "Als u problemen of ideeën heeft, neem dan gerust contact op."
+   },
+   "msg_rate_or_review": {
+      "message": "Beoordeel of schrijf een recensie in Chrome Web Store"
+   },
+   "msg_related_extension": {
+      "message": "Gerelateerde extensie:"
+   },
+   "msg_thanks_for_support": {
+      "message": "Bedankt voor uw steun!"
+   },
+   "msg_usage": {
+      "message": "Gebruik"
+   },
+   "msg_usage_reach_daily_quota": {
+      "message": "dagelijkse limiet bereikt"
+   },
+   "msg_what_you_think": {
+      "message": "Wat vindt u van deze extensie?"
+   },
+   "solo_dev_charge_fee": {
+      "message": "Als solo-ontwikkelaar vraag ik een kleine vergoeding om de kosten van het onderhouden van de service te helpen dekken. Ik waardeer uw begrip en steun echt."
+   },
+   "thanks": {
+      "message": "Gemaakt met ❤️. Bedankt voor het gebruik."
+   },
+   "tooltip_auto_show_thinking": {
+      "message": "Wanneer je een denkproces uitvouwt, wordt het opgenomen in je export. Je kunt elk denkproces uitvouwen of inklappen om te bepalen wat er wordt geëxporteerd."
+   },
+   "tooltip_copy_to_clipboard": {
+      "message": "Kopieer inhoud naar klembord in plaats van downloaden als bestand."
+   },
+   "tooltip_download_location": {
+      "message": "Wijzig waar bestanden worden opgeslagen of kies om elke keer gevraagd te worden in Chrome-instellingen."
+   },
+   "tooltip_main_checkbox": {
+      "message": "Selecteer of deselecteer snel alle berichten."
+   },
+   "tooltip_mute_export": {
+      "message": "Toon het Export Succes dialoogvenster niet."
+   },
+   "tooltip_page_break_per_prompt": {
+      "message": "Indien ingeschakeld, begint elke gebruikersprompt op een nieuwe pagina."
+   },
+   "tooltip_pro_plan_feature": {
+      "message": "Pro plan functie"
+   },
+   "tooltip_remove_branding": {
+      "message": "Verwijder ChatGPT Exporter branding, inclusief pictogram en link."
+   },
+   "tooltip_remove_icons": {
+      "message": "Verwijder gebruikers- en ChatGPT-pictogrammen in de PDF"
+   }
+}

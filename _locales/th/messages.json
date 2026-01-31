@@ -1,0 +1,173 @@
+{
+   "btn_checkout_plans": {
+      "message": "ดูแผน"
+   },
+   "export_settings_not_pdf_tagline": {
+      "message": "การตั้งค่าสำหรับประเภทการส่งออกที่ไม่ใช่ PDF"
+   },
+   "export_settings_tagline": {
+      "message": "การตั้งค่าทั่วไป"
+   },
+   "export_settings_title": {
+      "message": "การตั้งค่าการส่งออก"
+   },
+   "ext_description": {
+      "message": "ดาวน์โหลดบทสนทนา ChatGPT เป็น PDF, Markdown, ข้อความ ฯลฯ ดาวน์โหลดผลลัพธ์ ChatGPT เป็น PDF แปลง ChatGPT เป็น PDF ที่สวยงามได้อย่างง่ายดาย"
+   },
+   "ext_fulltitle": {
+      "message": "ChatGPT Exporter - ChatGPT เป็น PDF, MD และอื่นๆ"
+   },
+   "feedback": {
+      "message": "ข้อเสนอแนะ"
+   },
+   "label_auto_show_thinking": {
+      "message": "แสดงกระบวนการคิดอัตโนมัติ:"
+   },
+   "label_content_title": {
+      "message": "ชื่อเนื้อหา:"
+   },
+   "label_convo_link": {
+      "message": "ลิงก์การสนทนา:"
+   },
+   "label_copy_to_clipboard": {
+      "message": "คัดลอกไปยังคลิปบอร์ด:"
+   },
+   "label_dark_mode": {
+      "message": "โหมดมืด:"
+   },
+   "label_date_and_time": {
+      "message": "วันที่และเวลา:"
+   },
+   "label_display_btns": {
+      "message": "แสดง/ซ่อนปุ่มส่งออก:"
+   },
+   "label_download_location": {
+      "message": "ตำแหน่งการดาวน์โหลด:"
+   },
+   "label_file_name": {
+      "message": "ชื่อไฟล์:"
+   },
+   "label_file_name_prefix": {
+      "message": "คำนำหน้าชื่อไฟล์:"
+   },
+   "label_font_family": {
+      "message": "ฟอนต์:"
+   },
+   "label_font_size": {
+      "message": "ขนาดฟอนต์:"
+   },
+   "label_mute_export": {
+      "message": "ปิดเสียงการส่งออก:"
+   },
+   "label_page_break_per_prompt": {
+      "message": "ข้ามหน้าต่อคำถาม:"
+   },
+   "label_page_format": {
+      "message": "รูปแบบหน้า:"
+   },
+   "label_page_margin": {
+      "message": "ขอบหน้า:"
+   },
+   "label_remove_branding": {
+      "message": "ลบแบรนด์:"
+   },
+   "label_remove_icons": {
+      "message": "ลบไอคอน:"
+   },
+   "label_remove_page_number": {
+      "message": "ลบหมายเลขหน้า:"
+   },
+   "label_table_of_contents": {
+      "message": "สารบัญ:"
+   },
+   "label_user_info": {
+      "message": "ข้อมูลผู้ใช้:"
+   },
+   "language": {
+      "message": "Thai"
+   },
+   "link_contact_support": {
+      "message": "ติดต่อฝ่ายสนับสนุน"
+   },
+   "link_feature_request": {
+      "message": "ขอคุณสมบัติ"
+   },
+   "link_my_account": {
+      "message": "บัญชีของฉัน"
+   },
+   "link_open_chatgpt": {
+      "message": "เปิดเว็บไซต์ ChatGPT"
+   },
+   "link_settings_download": {
+      "message": "เปิดการตั้งค่า"
+   },
+   "msg_bad": {
+      "message": "แย่"
+   },
+   "msg_export_success": {
+      "message": "ส่งออกสำเร็จ!"
+   },
+   "msg_export_success_copy_to_clipboard": {
+      "message": "คัดลอกไปยังคลิปบอร์ดสำเร็จ!"
+   },
+   "msg_good": {
+      "message": "ดี"
+   },
+   "msg_help_others_learn_about_us": {
+      "message": "นี่จะช่วยให้ผู้อื่นเรียนรู้เพิ่มเติมเกี่ยวกับส่วนขยาย"
+   },
+   "msg_if_issue_or_idea": {
+      "message": "หากคุณมีปัญหาหรือความคิดเห็น โปรดติดต่อเรา"
+   },
+   "msg_rate_or_review": {
+      "message": "ให้คะแนนหรือเขียนรีวิวใน Chrome Web Store"
+   },
+   "msg_related_extension": {
+      "message": "ส่วนขยายที่เกี่ยวข้อง:"
+   },
+   "msg_thanks_for_support": {
+      "message": "ขอบคุณสำหรับการสนับสนุน!"
+   },
+   "msg_usage": {
+      "message": "การใช้งาน"
+   },
+   "msg_usage_reach_daily_quota": {
+      "message": "การใช้งานถึงโควตารายวันแล้ว"
+   },
+   "msg_what_you_think": {
+      "message": "คุณคิดอย่างไรกับส่วนขยายนี้?"
+   },
+   "solo_dev_charge_fee": {
+      "message": "ในฐานะนักพัฒนาอิสระ ฉันเรียกเก็บค่าธรรมเนียมเล็กน้อยเพื่อช่วยครอบคลุมค่าใช้จ่ายในการบำรุงรักษาบริการ ฉันขอบคุณจริงๆ สำหรับความเข้าใจและการสนับสนุนของคุณ"
+   },
+   "thanks": {
+      "message": "สร้างด้วย ❤️ ขอบคุณที่ใช้งาน"
+   },
+   "tooltip_auto_show_thinking": {
+      "message": "เมื่อคุณขยายกระบวนการคิด มันจะถูกรวมไว้ในการส่งออกของคุณ คุณสามารถขยายหรือย่อกระบวนการคิดแต่ละอันเพื่อควบคุมสิ่งที่จะถูกส่งออก"
+   },
+   "tooltip_copy_to_clipboard": {
+      "message": "คัดลอกเนื้อหาไปยังคลิปบอร์ดแทนการดาวน์โหลดเป็นไฟล์"
+   },
+   "tooltip_download_location": {
+      "message": "เปลี่ยนตำแหน่งที่ไฟล์ถูกบันทึกหรือเลือกให้ถามทุกครั้งในการตั้งค่า Chrome"
+   },
+   "tooltip_main_checkbox": {
+      "message": "เลือกหรือยกเลิกการเลือกข้อความทั้งหมดอย่างรวดเร็ว"
+   },
+   "tooltip_mute_export": {
+      "message": "ไม่แสดงกล่องโต้ตอบการส่งออกสำเร็จ"
+   },
+   "tooltip_page_break_per_prompt": {
+      "message": "เมื่อเปิดใช้งาน คำถามของผู้ใช้แต่ละคำจะเริ่มต้นที่หน้าใหม่"
+   },
+   "tooltip_pro_plan_feature": {
+      "message": "คุณสมบัติแผน Pro"
+   },
+   "tooltip_remove_branding": {
+      "message": "ลบแบรนด์ ChatGPT Exporter รวมถึงไอคอนและลิงก์"
+   },
+   "tooltip_remove_icons": {
+      "message": "ลบไอคอนผู้ใช้และ ChatGPT ใน PDF"
+   }
+}

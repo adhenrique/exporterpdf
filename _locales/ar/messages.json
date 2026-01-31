@@ -1,0 +1,173 @@
+{
+   "btn_checkout_plans": {
+      "message": "تحقق من الخطط"
+   },
+   "export_settings_not_pdf_tagline": {
+      "message": "الإعدادات لأنواع التصدير غير PDF."
+   },
+   "export_settings_tagline": {
+      "message": "الإعدادات الشائعة."
+   },
+   "export_settings_title": {
+      "message": "إعدادات التصدير"
+   },
+   "ext_description": {
+      "message": "قم بتنزيل محادثات ChatGPT كملفات PDF و Markdown والنص وغيرها. قم بتنزيل نتائج ChatGPT إلى PDF. قم بتحويل ChatGPT بسهولة إلى PDF جميل."
+   },
+   "ext_fulltitle": {
+      "message": "مصدّر ChatGPT - ChatGPT إلى PDF و MD والمزيد"
+   },
+   "feedback": {
+      "message": "التغذية الراجعة"
+   },
+   "label_auto_show_thinking": {
+      "message": "إظهار عملية التفكير تلقائياً:"
+   },
+   "label_content_title": {
+      "message": "عنوان المحتوى:"
+   },
+   "label_convo_link": {
+      "message": "رابط المحادثة:"
+   },
+   "label_copy_to_clipboard": {
+      "message": "نسخ إلى الحافظة:"
+   },
+   "label_dark_mode": {
+      "message": "الوضع الداكن:"
+   },
+   "label_date_and_time": {
+      "message": "التاريخ والوقت:"
+   },
+   "label_display_btns": {
+      "message": "إظهار / إخفاء أزرار التصدير:"
+   },
+   "label_download_location": {
+      "message": "موقع التنزيل:"
+   },
+   "label_file_name": {
+      "message": "اسم الملف:"
+   },
+   "label_file_name_prefix": {
+      "message": "بادئة اسم الملف:"
+   },
+   "label_font_family": {
+      "message": "الخط:"
+   },
+   "label_font_size": {
+      "message": "حجم الخط:"
+   },
+   "label_mute_export": {
+      "message": "كتم التصدير:"
+   },
+   "label_page_break_per_prompt": {
+      "message": "فاصل صفحة لكل سؤال:"
+   },
+   "label_page_format": {
+      "message": "تنسيق الصفحة:"
+   },
+   "label_page_margin": {
+      "message": "هوامش الصفحة:"
+   },
+   "label_remove_branding": {
+      "message": "إزالة العلامة التجارية:"
+   },
+   "label_remove_icons": {
+      "message": "إزالة الأيقونات:"
+   },
+   "label_remove_page_number": {
+      "message": "إزالة رقم الصفحة:"
+   },
+   "label_table_of_contents": {
+      "message": "جدول المحتويات:"
+   },
+   "label_user_info": {
+      "message": "معلومات المستخدم:"
+   },
+   "language": {
+      "message": "Arabic"
+   },
+   "link_contact_support": {
+      "message": "اتصل بالدعم"
+   },
+   "link_feature_request": {
+      "message": "طلب ميزة"
+   },
+   "link_my_account": {
+      "message": "حسابي"
+   },
+   "link_open_chatgpt": {
+      "message": "فتح موقع ChatGPT"
+   },
+   "link_settings_download": {
+      "message": "فتح الإعدادات"
+   },
+   "msg_bad": {
+      "message": "سيء"
+   },
+   "msg_export_success": {
+      "message": "نجح التصدير!"
+   },
+   "msg_export_success_copy_to_clipboard": {
+      "message": "نجح النسخ إلى الحافظة!"
+   },
+   "msg_good": {
+      "message": "جيد"
+   },
+   "msg_help_others_learn_about_us": {
+      "message": "هذا سيساعد الآخرين على معرفة المزيد عن الامتداد."
+   },
+   "msg_if_issue_or_idea": {
+      "message": "إذا كان لديك أي مشاكل أو أفكار، لا تتردد في التواصل معنا."
+   },
+   "msg_rate_or_review": {
+      "message": "قيم أو اكتب مراجعة في متجر Chrome Web"
+   },
+   "msg_related_extension": {
+      "message": "الامتداد المرتبط:"
+   },
+   "msg_thanks_for_support": {
+      "message": "شكراً لدعمك!"
+   },
+   "msg_usage": {
+      "message": "الاستخدام"
+   },
+   "msg_usage_reach_daily_quota": {
+      "message": "تم الوصول إلى الحصة اليومية"
+   },
+   "msg_what_you_think": {
+      "message": "ما رأيك في هذا الامتداد؟"
+   },
+   "solo_dev_charge_fee": {
+      "message": "كمطور مستقل، أتقاضى رسومًا صغيرة للمساعدة في تغطية تكاليف صيانة الخدمة. أنا أقدر حقًا تفهمك ودعمك."
+   },
+   "thanks": {
+      "message": "تم البناء بـ ❤️. شكرًا لاستخدامك."
+   },
+   "tooltip_auto_show_thinking": {
+      "message": "عندما توسع عملية تفكير، ستدرج في التصدير الخاص بك. يمكنك توسيع أو طي كل عملية تفكير للتحكم فيما يتم تصديره."
+   },
+   "tooltip_copy_to_clipboard": {
+      "message": "نسخ المحتوى إلى الحافظة بدلاً من التنزيل كملف."
+   },
+   "tooltip_download_location": {
+      "message": "تغيير مكان حفظ الملفات أو اختيار أن يتم سؤالك في كل مرة في إعدادات Chrome."
+   },
+   "tooltip_main_checkbox": {
+      "message": "حدد أو قم بإلغاء تحديد جميع الرسائل بسرعة."
+   },
+   "tooltip_mute_export": {
+      "message": "عدم عرض مربع حوار نجاح التصدير."
+   },
+   "tooltip_page_break_per_prompt": {
+      "message": "عند التفعيل، سيبدأ كل سؤال مستخدم في صفحة جديدة."
+   },
+   "tooltip_pro_plan_feature": {
+      "message": "ميزة الخطة الاحترافية"
+   },
+   "tooltip_remove_branding": {
+      "message": "إزالة العلامة التجارية لـ ChatGPT Exporter، بما في ذلك الأيقونة والرابط."
+   },
+   "tooltip_remove_icons": {
+      "message": "إزالة أيقونات المستخدم و ChatGPT في ملف PDF"
+   }
+}

@@ -1,0 +1,173 @@
+{
+   "btn_checkout_plans": {
+      "message": "Vezi planurile"
+   },
+   "export_settings_not_pdf_tagline": {
+      "message": "Setări pentru tipuri de export non-PDF."
+   },
+   "export_settings_tagline": {
+      "message": "Setări comune."
+   },
+   "export_settings_title": {
+      "message": "Setări export"
+   },
+   "ext_description": {
+      "message": "Descărcați conversațiile ChatGPT ca PDF, Markdown, Text etc. Descărcați rezultatele ChatGPT în PDF. Convertiți cu ușurință ChatGPT într-un PDF frumos."
+   },
+   "ext_fulltitle": {
+      "message": "ChatGPT Exporter - ChatGPT în PDF, MD și altele"
+   },
+   "feedback": {
+      "message": "Feedback"
+   },
+   "label_auto_show_thinking": {
+      "message": "Afișează automat procesul de gândire:"
+   },
+   "label_content_title": {
+      "message": "Titlul conținutului:"
+   },
+   "label_convo_link": {
+      "message": "Link conversație:"
+   },
+   "label_copy_to_clipboard": {
+      "message": "Copiază în clipboard:"
+   },
+   "label_dark_mode": {
+      "message": "Mod întunecat:"
+   },
+   "label_date_and_time": {
+      "message": "Data și Ora:"
+   },
+   "label_display_btns": {
+      "message": "Afișare / Ascundere butoane export:"
+   },
+   "label_download_location": {
+      "message": "Locația descărcării:"
+   },
+   "label_file_name": {
+      "message": "Nume fișier:"
+   },
+   "label_file_name_prefix": {
+      "message": "Prefix nume fișier:"
+   },
+   "label_font_family": {
+      "message": "Font:"
+   },
+   "label_font_size": {
+      "message": "Dimensiune font:"
+   },
+   "label_mute_export": {
+      "message": "Dezactivează sunet export:"
+   },
+   "label_page_break_per_prompt": {
+      "message": "Salt de pagină pe prompt:"
+   },
+   "label_page_format": {
+      "message": "Format pagină:"
+   },
+   "label_page_margin": {
+      "message": "Margine pagină:"
+   },
+   "label_remove_branding": {
+      "message": "Elimină branding:"
+   },
+   "label_remove_icons": {
+      "message": "Elimină iconițe:"
+   },
+   "label_remove_page_number": {
+      "message": "Elimină numărul paginii:"
+   },
+   "label_table_of_contents": {
+      "message": "Cuprins:"
+   },
+   "label_user_info": {
+      "message": "Informații utilizator:"
+   },
+   "language": {
+      "message": "Romanian"
+   },
+   "link_contact_support": {
+      "message": "Contactează suport"
+   },
+   "link_feature_request": {
+      "message": "Solicitare funcție"
+   },
+   "link_my_account": {
+      "message": "Contul meu"
+   },
+   "link_open_chatgpt": {
+      "message": "Deschide site-ul ChatGPT"
+   },
+   "link_settings_download": {
+      "message": "Deschide setări"
+   },
+   "msg_bad": {
+      "message": "Rău"
+   },
+   "msg_export_success": {
+      "message": "Export reușit!"
+   },
+   "msg_export_success_copy_to_clipboard": {
+      "message": "Copiere în clipboard reușită!"
+   },
+   "msg_good": {
+      "message": "Bun"
+   },
+   "msg_help_others_learn_about_us": {
+      "message": "Acest lucru ar ajuta pe alții să afle mai multe despre extensie."
+   },
+   "msg_if_issue_or_idea": {
+      "message": "Dacă aveți probleme sau idei, nu ezitați să ne contactați."
+   },
+   "msg_rate_or_review": {
+      "message": "Evaluați sau scrieți o recenzie în Chrome Web Store"
+   },
+   "msg_related_extension": {
+      "message": "Extensie asociată:"
+   },
+   "msg_thanks_for_support": {
+      "message": "Mulțumesc pentru suport!"
+   },
+   "msg_usage": {
+      "message": "Utilizare"
+   },
+   "msg_usage_reach_daily_quota": {
+      "message": "utilizarea a atins cota zilnică"
+   },
+   "msg_what_you_think": {
+      "message": "Ce părere aveți despre această extensie?"
+   },
+   "solo_dev_charge_fee": {
+      "message": "Ca dezvoltator independent, percep o taxă mică pentru a ajuta la acoperirea costurilor de întreținere a serviciului. Apreciez cu adevărat înțelegerea și suportul dumneavoastră."
+   },
+   "thanks": {
+      "message": "Construit cu ❤️. Mulțumesc pentru utilizare."
+   },
+   "tooltip_auto_show_thinking": {
+      "message": "Când extinzi un proces de gândire, va fi inclus în exportul tău. Poți extinde sau restrânge fiecare proces de gândire pentru a controla ce se exportă."
+   },
+   "tooltip_copy_to_clipboard": {
+      "message": "Copiază conținutul în clipboard în loc să îl descarci ca fișier."
+   },
+   "tooltip_download_location": {
+      "message": "Schimbați unde sunt salvate fișierele sau alegeți să fiți întrebați de fiecare dată în Setările Chrome."
+   },
+   "tooltip_main_checkbox": {
+      "message": "Selectați sau deselectați rapid toate mesajele."
+   },
+   "tooltip_mute_export": {
+      "message": "Nu afișa caseta de dialog pentru export reușit."
+   },
+   "tooltip_page_break_per_prompt": {
+      "message": "Când este activat, fiecare prompt de utilizator va începe pe o pagină nouă."
+   },
+   "tooltip_pro_plan_feature": {
+      "message": "Funcție plan Pro"
+   },
+   "tooltip_remove_branding": {
+      "message": "Eliminați branding-ul ChatGPT Exporter, inclusiv iconița și link-ul."
+   },
+   "tooltip_remove_icons": {
+      "message": "Eliminați iconițele utilizatorului și ChatGPT din PDF"
+   }
+}

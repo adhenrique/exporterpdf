@@ -1,0 +1,173 @@
+{
+   "btn_checkout_plans": {
+      "message": "Переглянути плани"
+   },
+   "export_settings_not_pdf_tagline": {
+      "message": "Налаштування для типів експорту, відмінних від PDF."
+   },
+   "export_settings_tagline": {
+      "message": "Загальні налаштування."
+   },
+   "export_settings_title": {
+      "message": "Налаштування експорту"
+   },
+   "ext_description": {
+      "message": "Завантажуйте розмови ChatGPT як PDF, Markdown, текст тощо. Завантажуйте результати ChatGPT у PDF. Легко конвертуйте ChatGPT у гарний PDF."
+   },
+   "ext_fulltitle": {
+      "message": "ChatGPT Exporter - ChatGPT у PDF, MD та більше"
+   },
+   "feedback": {
+      "message": "Відгук"
+   },
+   "label_auto_show_thinking": {
+      "message": "Автоматично показувати процес мислення:"
+   },
+   "label_content_title": {
+      "message": "Заголовок вмісту:"
+   },
+   "label_convo_link": {
+      "message": "Посилання на розмову:"
+   },
+   "label_copy_to_clipboard": {
+      "message": "Копіювати в буфер обміну:"
+   },
+   "label_dark_mode": {
+      "message": "Темний режим:"
+   },
+   "label_date_and_time": {
+      "message": "Дата та час:"
+   },
+   "label_display_btns": {
+      "message": "Показати / Приховати кнопки експорту:"
+   },
+   "label_download_location": {
+      "message": "Місце завантаження:"
+   },
+   "label_file_name": {
+      "message": "Назва файлу:"
+   },
+   "label_file_name_prefix": {
+      "message": "Префікс назви файлу:"
+   },
+   "label_font_family": {
+      "message": "Шрифт:"
+   },
+   "label_font_size": {
+      "message": "Розмір шрифту:"
+   },
+   "label_mute_export": {
+      "message": "Вимкнути звук експорту:"
+   },
+   "label_page_break_per_prompt": {
+      "message": "Розрив сторінки на кожен запит:"
+   },
+   "label_page_format": {
+      "message": "Формат сторінки:"
+   },
+   "label_page_margin": {
+      "message": "Поля сторінки:"
+   },
+   "label_remove_branding": {
+      "message": "Видалити брендинг:"
+   },
+   "label_remove_icons": {
+      "message": "Видалити іконки:"
+   },
+   "label_remove_page_number": {
+      "message": "Видалити номер сторінки:"
+   },
+   "label_table_of_contents": {
+      "message": "Зміст:"
+   },
+   "label_user_info": {
+      "message": "Інформація про користувача:"
+   },
+   "language": {
+      "message": "Ukrainian"
+   },
+   "link_contact_support": {
+      "message": "Зв'язатися з підтримкою"
+   },
+   "link_feature_request": {
+      "message": "Запит функції"
+   },
+   "link_my_account": {
+      "message": "Мій обліковий запис"
+   },
+   "link_open_chatgpt": {
+      "message": "Відкрити веб-сайт ChatGPT"
+   },
+   "link_settings_download": {
+      "message": "Відкрити налаштування"
+   },
+   "msg_bad": {
+      "message": "Погано"
+   },
+   "msg_export_success": {
+      "message": "Експорт успішний!"
+   },
+   "msg_export_success_copy_to_clipboard": {
+      "message": "Копіювання в буфер обміну успішне!"
+   },
+   "msg_good": {
+      "message": "Добре"
+   },
+   "msg_help_others_learn_about_us": {
+      "message": "Це допоможе іншим дізнатися більше про розширення."
+   },
+   "msg_if_issue_or_idea": {
+      "message": "Якщо у вас є проблеми або ідеї, будь ласка, зв'яжіться з нами."
+   },
+   "msg_rate_or_review": {
+      "message": "Оцініть або залиште відгук у Chrome Web Store"
+   },
+   "msg_related_extension": {
+      "message": "Пов'язане розширення:"
+   },
+   "msg_thanks_for_support": {
+      "message": "Дякуємо за вашу підтримку!"
+   },
+   "msg_usage": {
+      "message": "Використання"
+   },
+   "msg_usage_reach_daily_quota": {
+      "message": "досягнуто щоденну квоту"
+   },
+   "msg_what_you_think": {
+      "message": "Що ви думаєте про це розширення?"
+   },
+   "solo_dev_charge_fee": {
+      "message": "Як самостійний розробник, я стягую невелику плату, щоб допомогти покрити витрати на підтримку сервісу. Я дійсно ціную ваше розуміння та підтримку."
+   },
+   "thanks": {
+      "message": "Створено з ❤️. Дякуємо за використання."
+   },
+   "tooltip_auto_show_thinking": {
+      "message": "Коли ви розгортаєте процес мислення, він буде включений у ваш експорт. Ви можете розгортати або згортати кожен процес мислення, щоб контролювати, що експортується."
+   },
+   "tooltip_copy_to_clipboard": {
+      "message": "Копіювати вміст в буфер обміну замість завантаження як файл."
+   },
+   "tooltip_download_location": {
+      "message": "Змінити місце збереження файлів або вибрати, щоб запитувати кожного разу в налаштуваннях Chrome."
+   },
+   "tooltip_main_checkbox": {
+      "message": "Швидко виберіть або скасуйте вибір усіх повідомлень."
+   },
+   "tooltip_mute_export": {
+      "message": "Не показувати діалогове вікно успішного експорту."
+   },
+   "tooltip_page_break_per_prompt": {
+      "message": "Коли увімкнено, кожен користувацький запит починатиметься з нової сторінки."
+   },
+   "tooltip_pro_plan_feature": {
+      "message": "Функція Pro-плану"
+   },
+   "tooltip_remove_branding": {
+      "message": "Видаліть брендинг ChatGPT Exporter, включаючи іконку та посилання."
+   },
+   "tooltip_remove_icons": {
+      "message": "Видаліть іконки користувача та ChatGPT у PDF"
+   }
+}
